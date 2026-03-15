@@ -1,0 +1,11 @@
+# Node artifacts
+node_modules/
+
+# Environment files
+.env
+
+# Generated runtime config
+firebase-config.json
+
+# OS files
+.DS_Store

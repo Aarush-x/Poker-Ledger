@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poker Ledger</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-controls">
+        <button id="theme-toggle" onclick="toggleTheme()">🌙 DARK</button>
+    </div>
+
+    <div class="center-heading">
+        <h1>♠️ Poker Ledger ♣️</h1>
+    </div>
+
+    <div class="room-controls">
+        <input type="text" id="room-code-input" placeholder="ENTER ROOM CODE">
+        <button onclick="joinRoom()">JOIN / CREATE</button>
+        <div id="room-status"></div>
+    </div>
+    
+    <div class="chip-key">
+        <span>⚫ 100¢</span>
+        <span>🟢 50¢</span>
+        <span>⚪ 20¢</span>
+        <span>🔵 10¢</span>
+        <span>🔴 5¢</span>
+    </div>
+
+    <div class="center-heading">
+        <h2>Net Balances</h2>
+    </div>
+    
+    <div id="player-cards" class="grid"></div>
+
+    <div class="add-player-row">
+        <input type="text" id="new-player-name" placeholder="ADD PLAYER...">
+        <button onclick="addNewPlayer()">ADD</button>
+    </div>
+
+    <div class="payout-section">
+        <h2>💸 GLOBAL PAYOUTS</h2>
+        <div id="payout-container" class="payout-list">
+            <span>No debts to settle yet.</span>
+        </div>
+        <button id="copy-btn" onclick="copySummary()" style="display: none;">📋 COPY TEXT SUMMARY</button>
+    </div>
+
+    <div class="input-section">
+        <div class="center-heading">
+            <h2>LOG A ROUND</h2>
+        </div>
+        
+        <div id="round-inputs"></div>
+        
+        <button onclick="submitRound()" style="margin-top: 20px;">SUBMIT ROUND</button>
+    </div>
+
+    <div class="history">
+        <div class="center-heading">
+            <h2 style="font-size: 1em;">ROUND HISTORY</h2>
+        </div>
+        <div id="log-container">
+            <div class="log-entry" style="text-align: center;">No rounds logged yet.</div>
+        </div>
+    </div>
+
+    <button class="reset-btn" onclick="resetGame()">🚨 RESET GAME (CLEAR DATA)</button>
+
+    <div id="player-modal" class="modal">
+      <div class="modal-content">
+        <div class="close-btn" onclick="closeModal()">✖</div>
+        <h2 id="modal-title">PLAYER NAME</h2>
+        <div id="modal-body"></div>
+      </div>
+    </div>
+
+   <script type="module" src="script.js"></script>
+</body>
+</html>
